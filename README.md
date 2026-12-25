@@ -1,6 +1,6 @@
-# ✈️ Légitársasági utaselégedettség előrejelzése & Interaktív ML App
+# ✈️ Légitársasági utaselégedettség előrejelzése & Interaktív App
 
-A projekt célja nem csupán egy pontos osztályozó modell betanítása volt, hanem a döntések SHAP magyarázhatósága, az üzleti korlátok feltárása, valamint mindezek bemutatása egy élő, interaktív Streamlit webalkalmazásban.
+A projekt célja nem csupán egy pontos osztályozó modell betanítása volt, hanem a döntések SHAP magyarázhatósága, az üzleti korlátok feltárása, valamint mindezek bemutatása egy interaktív Streamlit webalkalmazásban.
 ---
 
 ## 🎯 A projekt célja és főbb elemei
